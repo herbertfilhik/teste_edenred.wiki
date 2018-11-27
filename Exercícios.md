@@ -33,3 +33,11 @@ Executar os testes pelo comando
 
 verificar o report e screenshot de telas no caminho abaixo
   - C:\teste_edenred\Project\FirstAutomatedTestsProject\Selenium CSharp Specflow\bin\TestResults
+
+# ### **# Ambos Exercícios **
+Ambos os Exercíos podem ser executados pelo Visual Studio realizando so passos:
+  - Acessar Visual Studio
+  - Abrir Solução ou projeto (Project ou teste_edenred)
+  - Realizar um Build Clean
+  - Realizar Rebuild
+  - Executar solução acessando Test/Run/All Tests
