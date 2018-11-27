@@ -4,8 +4,9 @@ Criar a pasta teste_edenred no c:\
 mk dir \teste_edenred
 cd \teste_edenred
 Baixar o projeto do repositório
-git clone (link do repositorio)
+git clone git@github.com:herbertfilhik/teste_edenred.git
 
+---
 
 # ### **# Exercício 01**
 Acessar o caminho do projeto
