@@ -20,7 +20,7 @@ Executar os testes pelo comando
   - dotnet test CodedUITestProject1.csproj
 
 verificar o report e screenshot de telas no caminho abaixo
-  - C:\teste_edenred\Project\FirstAutomatedTestsProject\Selenium CSharp Specflow\bin\TestResults
+  - C:\teste_edenred\teste_edenred\TestResults
 
 ---
 
