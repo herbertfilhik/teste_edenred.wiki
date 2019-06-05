@@ -1,5 +1,5 @@
 
-# ### **# Baixar os Exercícios**
+# ### **# Baixar os Exercícios***
 * Acessar CMD
 
 * Criar a pasta teste_edenred no c:\
